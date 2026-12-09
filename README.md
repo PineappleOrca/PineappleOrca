@@ -33,7 +33,7 @@ Databases
 
 Frameworks / Libraries
 
-<img src="https://skillicons.dev/icons?i=apachespark,streamlit,polarsnumpy,pandas,scipy,sklearn,fastapi,react" />
+<img src="https://skillicons.dev/icons?i=apachespark,streamlit,polars,numpy,pandas,scipy,sklearn,fastapi,react" />
 
 
 Tools
