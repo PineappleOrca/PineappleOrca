@@ -15,20 +15,41 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<h3> Languages </h3>
-<img src="https://simpleskill.icons.workers.dev/svg?i=python" />
-<h3> Languages I have worked with professionally </h3>
-<img src="https://simpleskill.icons.workers.dev/svg?i=c,cplusplus,go" />
-<h3> Languages I am learning/trying  </h3>
-<img src="https://simpleskill.icons.workers.dev/svg?i=javascript,typescript" />
-<h3> Databases </h3>
-<img src="https://simpleskill.icons.workers.dev/svg?i=sqlite,postgresql,mysql" />
-<h3> Frameworks/Libraries </h3>
-<img src="https://simpleskill.icons.workers.dev/svg?i=numpy,pandas,apachespark,streamlit,scipy,scikitlearn,fastapi,polars,uv,react" />
-<h3> Tools </h3>
-<img src="https://simpleskill.icons.workers.dev/svg?i=databricks,docker,git,gnubash,githubactions,apacheairflow,postman,grafana,terraform,dbt" />
-<h3> OS </h3>
-<img src="https://simpleskill.icons.workers.dev/svg?i=microsoft,Apple,linux" />
+Languages
+
+<img src="https://skillicons.dev/icons?i=python" />
+
+Languages I have worked with professionally
+
+<img src="https://skillicons.dev/icons?i=c,cpp,go" />
+
+Languages I am learning / trying
+
+<img src="https://skillicons.dev/icons?i=js,ts" />
+
+Databases
+
+<img src="https://skillicons.dev/icons?i=sqlite,postgres,mysql" />
+
+Frameworks / Libraries
+
+<img src="https://skillicons.dev/icons?i=numpy,pandas,scipy,sklearn,fastapi,react" />
+
+<img src="https://cdn.simpleicons.org/apachespark/E25A1C" />
+<img src="https://cdn.simpleicons.org/streamlit/FF4B4B" />
+<img src="https://cdn.simpleicons.org/polars/CD792C" />
+
+Tools
+
+<img src="https://skillicons.dev/icons?i=databricks,docker,git,bash,githubactions,postman,grafana,terraform" />
+
+<img src="https://cdn.simpleicons.org/apacheairflow/017CEE" />
+<img src="https://cdn.simpleicons.org/dbt/FF694B" />
+<img src="https://cdn.simpleicons.org/uv/DE5FE9" />
+
+Operating Systems
+
+<img src="https://skillicons.dev/icons?i=windows,apple,linux" />
 
 -> Boot.dev account: https://www.boot.dev/u/tsmpikachu (For certifications)
 
