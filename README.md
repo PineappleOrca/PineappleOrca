@@ -35,17 +35,17 @@ Frameworks / Libraries
 
 <img src="https://skillicons.dev/icons?i=numpy,pandas,scipy,sklearn,fastapi,react" />
 
-<img src="https://cdn.simpleicons.org/apachespark/E25A1C" />
-<img src="https://cdn.simpleicons.org/streamlit/FF4B4B" />
-<img src="https://cdn.simpleicons.org/polars/CD792C" />
+<img src="https://cdn.simpleicons.org/apachespark" />
+<img src="https://cdn.simpleicons.org/streamlit" />
+<img src="https://cdn.simpleicons.org/polars" />
 
 Tools
 
 <img src="https://skillicons.dev/icons?i=databricks,docker,git,bash,githubactions,postman,grafana,terraform" />
 
-<img src="https://cdn.simpleicons.org/apacheairflow/017CEE" />
-<img src="https://cdn.simpleicons.org/dbt/FF694B" />
-<img src="https://cdn.simpleicons.org/uv/DE5FE9" />
+<img src="https://cdn.simpleicons.org/apacheairflow" />
+<img src="https://cdn.simpleicons.org/dbt">
+<img src="https://cdn.simpleicons.org/uv" />
 
 Operating Systems
 
