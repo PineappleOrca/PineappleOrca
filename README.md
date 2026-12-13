@@ -38,7 +38,7 @@ Frameworks / Libraries
 
 Tools
 
-<img src="https://skillicons.dev/icons?i=databricks,docker,git,bash,githubactions,postman,grafana,terraform,uv,apacheairflow,dbt" />
+<img src="https://skillicons.dev/icons?i=databricks,docker,git,bash,githubactions,postman,grafana,terraform,uv,apacheairflow,dbt,databricks" />
 
 Operating Systems
 
