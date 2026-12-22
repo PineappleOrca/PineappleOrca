@@ -34,7 +34,7 @@ Frameworks / Libraries
 
 Tools
 
-<img src="https://skillicons.dev/icons?i=docker,git,bash,githubactions,postman,grafana,github,,aws,databricks" />
+<img src="https://skillicons.dev/icons?i=docker,git,bash,githubactions,postman,grafana,github,aws" />
 
 Operating Systems
 
