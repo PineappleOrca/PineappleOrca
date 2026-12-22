@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 Languages I have worked with professionally
 
-<img src="https://skillicons.dev/icons?i=pythom,c,cpp,go" />
+<img src="https://skillicons.dev/icons?i=python,c,cpp,go" />
 
 Languages I am learning / trying
 
@@ -34,7 +34,7 @@ Frameworks / Libraries
 
 Tools
 
-<img src="https://skillicons.dev/icons?i=docker,git,bash,githubactions,postman,grafana,uv,databricks" />
+<img src="https://skillicons.dev/icons?i=docker,git,bash,githubactions,postman,grafana,github,databricks" />
 
 Operating Systems
 
