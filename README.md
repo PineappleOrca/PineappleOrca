@@ -15,13 +15,9 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-Languages
-
-<img src="https://skillicons.dev/icons?i=python" />
-
 Languages I have worked with professionally
 
-<img src="https://skillicons.dev/icons?i=c,cpp,go" />
+<img src="https://skillicons.dev/icons?i=pythom,c,cpp,go" />
 
 Languages I am learning / trying
 
