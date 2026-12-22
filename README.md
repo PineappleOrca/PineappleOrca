@@ -33,12 +33,12 @@ Databases
 
 Frameworks / Libraries
 
-<img src="https://skillicons.dev/icons?i=apachespark,streamlit,polars,numpy,pandas,scipy,sklearn,fastapi,react" />
+<img src="https://skillicons.dev/icons?i=apachespark,streamlit,polars,numpy,pandas,scipy,fastapi" />
 
 
 Tools
 
-<img src="https://skillicons.dev/icons?i=databricks,docker,git,bash,githubactions,postman,grafana,terraform,uv,apacheairflow,dbt,databricks" />
+<img src="https://skillicons.dev/icons?i=docker,git,bash,githubactions,postman,grafana,uv,databricks" />
 
 Operating Systems
 
